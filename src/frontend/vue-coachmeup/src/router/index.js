@@ -4,6 +4,7 @@ import StudentSignInPage from '@/views/StudentSignInPage.vue'
 import StudentSignUpPage from '@/views/StudentSignUpPage.vue'
 import CoachSignInPage from '@/views/CoachSignInPage.vue'
 import CoachSignUpPage from '@/views/CoachSignUpPage.vue'
+import StudentMainPage from '@/views/StudentMainPage.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -40,6 +41,11 @@ const router = createRouter({
       path: '/coachSignUp',
       name: 'coachSignUp',
       component: CoachSignUpPage
+    },
+    {
+      path: '/studentMain',
+      name: 'studentMain',
+      component: StudentMainPage
     }
   ]
 })
