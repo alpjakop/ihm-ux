@@ -38,7 +38,7 @@ export default {
     onSubmit() {
       console.log('Username:', this.username);
       console.log('Password:', this.password);
-      this.$router.push('/coachHome');
+      this.$router.push('/coachMain');
     },
   },
 };
