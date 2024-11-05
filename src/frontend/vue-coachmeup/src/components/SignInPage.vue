@@ -1,7 +1,7 @@
 <template>
     <div class="signin-container">
       <div class="logo-section">
-        <img src="@/assets/signin-coachmeup.png" alt="CoachMeUp logo" class="logo" />
+        <img src="@/assets/coachmeup-logo.png" alt="CoachMeUp logo" class="logo" />
       </div>
       <div class="signin-form">
         <h3>Sign In</h3>

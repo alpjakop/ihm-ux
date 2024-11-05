@@ -2,7 +2,7 @@
     <div class="signup-container">
       <div class="form-box">
         <h1>Sign Up for</h1>
-        <img src="@/assets/signin-coachmeup.png" alt="CoachMeUp logo" class="logo" />
+        <img src="@/assets/coachmeup-logo.png" alt="CoachMeUp logo" class="logo" />
         <p class="subtitle">
           Create a free account or <a href="/signin">Sign In</a>
         </p>
