@@ -1,7 +1,9 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
+import HomePage from '../views/HomePage.vue'
 import StudentSignInPage from '@/views/StudentSignInPage.vue'
 import StudentSignUpPage from '@/views/StudentSignUpPage.vue'
+import CoachSignInPage from '@/views/CoachSignInPage.vue'
+import CoachSignUpPage from '@/views/CoachSignUpPage.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -9,7 +11,7 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: HomeView
+      component: HomePage
     },
     {
       path: '/about',
@@ -20,14 +22,24 @@ const router = createRouter({
       component: () => import('../views/AboutView.vue')
     },
     {
-      path: '/signin',
-      name: 'signIn',
+      path: '/studentSignIn',
+      name: 'studentSignIn',
       component: StudentSignInPage
     },
     {
-      path: '/signup',
-      name: 'signUp',
+      path: '/studentSignUp',
+      name: 'studentSignUp',
       component: StudentSignUpPage
+    },
+    {
+      path: '/coachSignIn',
+      name: 'coachSignIn',
+      component: CoachSignInPage
+    },
+    {
+      path: '/coachSignUp',
+      name: 'coachSignUp',
+      component: CoachSignUpPage
     }
   ]
 })
