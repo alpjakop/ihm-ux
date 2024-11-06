@@ -1,25 +1,16 @@
 <template>
     <div class="calendar-wrapper">
-      <vue-cal
-        :events="formattedEvents"
-        default-view="month"
-        time-from="08:00"
-        time-to="20:00"
-        :on-event-click="onEventClick"
+      <!-- Expanded Month Calendar with Events -->
+      <VCalendar
+        expanded
+        :attributes="eventAttributes"
       />
     </div>
   </template>
   
   <script>
-  // Import Vue Cal if you installed it
-  import VueCal from 'vue-cal';
-  import 'vue-cal/dist/vuecal.css';
-  
   export default {
-    name: 'Student-Calendar',
-    components: {
-      VueCal,
-    },
+    name: 'StudentCalendar',
     props: {
       appointments: {
         type: Array,
@@ -27,18 +18,21 @@
       },
     },
     computed: {
-      formattedEvents() {
-        // Format the appointments to be compatible with the calendar component
-        return this.appointments.map(appointment => ({
-          title: `${appointment.coach} - ${appointment.student}`,
-          start: appointment.date,
-          end: appointment.date,
+      eventAttributes() {
+        // Map appointments to VCalendar attributes format
+        return this.appointments.map((appointment) => ({
+          key: appointment.id,
+          dates: new Date(appointment.date), // Date of the event
+          dot: true, // Show a dot on the date
+          highlight: {
+            style: {
+              backgroundColor: '#fbbd08', // Light red color for events
+            },
+          },
+          popover: {
+            label: `${appointment.coach} with ${appointment.student}`,
+          },
         }));
-      },
-    },
-    methods: {
-      onEventClick(event) {
-        alert(`Appointment with ${event.title}`);
       },
     },
   };
@@ -46,6 +40,7 @@
   
   <style scoped>
   .calendar-wrapper {
+    width: 100%; /* Full width */
     padding: 20px;
     background-color: #2b2b28;
     border-radius: 10px;
