@@ -14,9 +14,9 @@
     setup() {
       const router = useRouter();
   
-      const goToHome = () => router.push('/');
-      const goToCalendar = () => router.push('/calendar'); // Ensure you have this route defined
-      const goToProfile = () => router.push('/profile'); // Ensure you have this route defined
+      const goToHome = () => router.push('/studentMain');
+      const goToCalendar = () => router.push('/calendar'); //TODO
+      const goToProfile = () => router.push('/profile'); //TODO
   
       return { goToHome, goToCalendar, goToProfile };
     }

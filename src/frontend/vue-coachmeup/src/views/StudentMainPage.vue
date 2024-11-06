@@ -18,7 +18,7 @@
 </template>
 
 <script>
-import NavigationBar from '@/components/NavigationBar.vue';
+import NavigationBar from '@/components/NavigationBarStudent.vue';
 import SportsFilter from '@/components/SportsFilter.vue';
 import CoachCard from '@/components/CoachCard.vue';
 
