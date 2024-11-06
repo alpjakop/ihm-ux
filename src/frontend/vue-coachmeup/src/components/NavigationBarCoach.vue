@@ -1,55 +1,52 @@
 <!-- src/components/NavigationBar.vue -->
 <template>
-    <nav class="navbar">
-      <button class="nav-button" @click="goToHome">Home</button>
-      <button class="nav-button" @click="goToCalendar">Calendar</button>
-      <button class="nav-button" @click="goToProfile">Profile</button>
-    </nav>
-  </template>
-  
-  <script>
-  import { useRouter } from 'vue-router';
-  
-  export default {
-    setup() {
-      const router = useRouter();
-  
-      const goToHome = () => router.push('/coachMain');
-      const goToCalendar = () => router.push('/calendar'); //TODO
-      const goToProfile = () => router.push('/profile'); //TODO
-  
-      return { goToHome, goToCalendar, goToProfile };
-    }
-  };
-  </script>
-  
-  <style scoped>
-  .navbar {
-    display: flex;
-    justify-content: space-around; /* Distribute buttons evenly */
-    align-items: center;
-    background-color: black; /* Black background */
-    color: white; /* White text */
-    padding: 10px 0; /* Padding for top and bottom */
-    position: fixed; /* Fix the navbar at the top */
-    top: 0; /* Position it at the top */
-    left: 0; /* Align to the left edge */
-    right: 0; /* Align to the right edge */
-    width: 100%; /* Full width */
-    z-index: 1000; /* Ensure it appears above other content */
+  <nav class="navbar">
+    <button class="nav-button" @click="goToHome">Home</button>
+    <button class="nav-button" @click="goToProfile">Profile</button>
+  </nav>
+</template>
+
+<script>
+import { useRouter } from 'vue-router';
+
+export default {
+  setup() {
+    const router = useRouter();
+
+    const goToHome = () => router.push('/coachMain'); // Redirect to coach main page
+    const goToProfile = () => router.push('/coachProfile'); // Redirect to coach profile
+
+    return { goToHome, goToProfile };
   }
-  
-  .nav-button {
-    background-color: transparent; /* Transparent background */
-    color: white; /* White text */
-    border: none; /* No border */
-    cursor: pointer; /* Pointer on hover */
-    font-size: 16px; /* Font size */
-    padding: 10px 20px; /* Padding around the button */
-  }
-  
-  .nav-button:hover {
-    text-decoration: underline; /* Underline on hover for visual feedback */
-  }
-  </style>
-  
+};
+</script>
+
+<style scoped>
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: black;
+  color: white;
+  padding: 10px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav-button {
+  background-color: transparent;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 10px 20px;
+}
+
+.nav-button:hover {
+  text-decoration: underline;
+}
+</style>
