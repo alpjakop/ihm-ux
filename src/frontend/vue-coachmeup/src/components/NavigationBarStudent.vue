@@ -15,7 +15,7 @@
       const router = useRouter();
   
       const goToHome = () => router.push('/studentMain');
-      const goToCalendar = () => router.push('/calendar'); //TODO
+      const goToCalendar = () => router.push('/studentCalendar');
       const goToProfile = () => router.push('/profile'); //TODO
   
       return { goToHome, goToCalendar, goToProfile };

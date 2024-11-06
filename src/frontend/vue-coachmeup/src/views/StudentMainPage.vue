@@ -1,7 +1,7 @@
 <template>
   <div class="main-page">
     <!-- Navigation Bar Component -->
-    <NavigationBar />
+    <NavigationBarStudent />
 
     <!-- Sports Filter Component -->
     <SportsFilter @sport-selected="filterBySport" :selectedSport="selectedSport" />
@@ -18,14 +18,14 @@
 </template>
 
 <script>
-import NavigationBar from '@/components/NavigationBarStudent.vue';
+import NavigationBarStudent from '@/components/NavigationBarStudent.vue';
 import SportsFilter from '@/components/SportsFilter.vue';
 import CoachCard from '@/components/CoachCard.vue';
 
 export default {
   name: 'MainPage',
   components: {
-    NavigationBar,
+    NavigationBarStudent,
     SportsFilter,
     CoachCard,
   },
@@ -56,7 +56,8 @@ export default {
   },
   methods: {
     filterBySport(sport) {
-      this.selectedSport = sport;
+      // Toggle the selected sport filter
+      this.selectedSport = this.selectedSport === sport ? '' : sport;
     },
   },
 };
@@ -67,6 +68,7 @@ export default {
 .main-page {
   background-color: #2b2b28; /* Matches your screenshot background */
   padding: 20px;
+  padding-top: 60px;
   height: 100vh; /* Ensures it covers the full viewport height */
   width: 100vw;
 }
@@ -104,19 +106,19 @@ export default {
 
 /* Different colors for each sport */
 .basketball {
-  background-color: #81ecec; /* Light blue for Basketball */
+  background-color: #fce38a; /* Light blue for Basketball */
 }
 
 .tennis {
-  background-color: #ffeaa7; /* Light yellow for Tennis */
+  background-color: #95e1d3; /* Light yellow for Tennis */
 }
 
 .badminton {
-  background-color: #00cec9; /* Light green for Badminton */
+  background-color: #eaffd0; /* Light green for Badminton */
 }
 
 .box {
-  background-color: #fab1a0; /* Light red for Box */
+  background-color: #f38181; /* Light red for Box */
 }
 
 /* Styling for the sports filter buttons */

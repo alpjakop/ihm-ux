@@ -12,7 +12,7 @@
   
         <!-- Profile information area -->
         <div class="profile-info">
-          <img src="@/assets/default-profile.png" alt="Profile Picture" class="profile-picture" />
+          <img src="@/assets/coachmeup-logo.png" alt="Profile Picture" class="profile-picture" />
           <h2 class="coach-name">Coach Name</h2>
           <p class="coach-email">email@example.com</p>
           <p class="coach-phone">+123 456 7890</p>
