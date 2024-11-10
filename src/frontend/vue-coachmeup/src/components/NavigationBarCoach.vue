@@ -1,8 +1,12 @@
 <!-- src/components/NavigationBar.vue -->
 <template>
   <nav class="navbar">
-    <button class="nav-button" @click="goToHome">Home</button>
-    <button class="nav-button" @click="goToProfile">Profile</button>
+    <button class="nav-button" @click="goToHome">
+      <font-awesome-icon :icon="['fas', 'home']" /> Home
+    </button> 
+    <button class="nav-button" @click="goToProfile">
+      <font-awesome-icon :icon="['fas', 'user']" /> Profile
+    </button>
   </nav>
 </template>
 
