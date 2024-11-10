@@ -27,6 +27,7 @@ export default {
           { id: 2, student: 'Student 2', date: '2024-11-12', time: '12:30' },
           { id: 3, student: 'Student 3', date: '2024-11-15', time: '13:00' },
           { id: 4, student: 'Student 4', date: '2024-11-17', time: '17:30' },
+          { id: 5, student: 'Student 4', date: '2024-12-17', time: '17:30' },
           // Add more appointments as needed
       ],
     };
@@ -39,18 +40,17 @@ export default {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: #2b2b28; /* Matches the background color to avoid white spaces */
+  background-color: #2b2b28; 
   min-height: 100vh;
   width: 100vw;
   padding: 0;
-  margin: 40px;
+  padding-top: 60px;
 }
 
 .calendar-container {
-  width: 100%; /* Make the calendar container span full width */
-  max-width: 1200px; /* Optional max-width to limit size on large screens */
-  padding: 20px; /* Optional padding around calendar */
-  box-sizing: border-box; /* Ensures padding doesn’t affect width */
+  width: 100%; 
+  max-width: 1200px; 
+  padding: 20px; 
   display: flex;
   justify-content: center;
 }

@@ -3,6 +3,7 @@
       <!-- Expanded Month Calendar with Events -->
       <VCalendar
         expanded
+        :rows="2"
         :attributes="eventAttributes"
       />
     </div>

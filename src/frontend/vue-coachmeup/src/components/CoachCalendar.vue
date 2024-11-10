@@ -3,6 +3,7 @@
       <!-- Expanded Month Calendar with Events -->
       <VCalendar
         expanded
+        :rows="2"
         :attributes="eventAttributes"
       />
     </div>
@@ -42,6 +43,7 @@
   .calendar-wrapper {
     width: 100%; /* Full width */
     padding: 20px;
+    height: 500px;
     background-color: #2b2b28;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);

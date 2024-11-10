@@ -35,12 +35,13 @@ export default {
       coaches: [
         { id: 1, name: 'Hermann Darling', sport: 'Tennis' },
         { id: 2, name: 'Helen Grosser', sport: 'Basketball' },
-        { id: 3, name: 'Jo Harvey', sport: 'Tennis' },
+        { id: 3, name: 'Jo Harvey', sport: 'Box' },
         { id: 4, name: 'Robert Henderson', sport: 'Box' },
         { id: 5, name: 'Jorge Daniel', sport: 'Tennis' },
         { id: 6, name: 'Selena Roach', sport: 'Basketball' },
         { id: 7, name: 'Alicia Reynolds', sport: 'Tennis' },
-        { id: 8, name: 'Aden Bennett', sport: 'Box' },
+        { id: 8, name: 'Aden Bennett', sport: 'Tennis' },
+        { id: 9, name: 'Graham Peck', sport: 'Badminton' },
         // Add more coaches here...
       ],
     };
