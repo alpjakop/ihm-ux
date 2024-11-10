@@ -30,7 +30,7 @@
     methods: {
       goToProfile() {
         // Route to the coach's profile page
-        this.$router.push(`/profile/${this.coach.id}`);
+        this.$router.push(`/coachProfile${this.coach.id}`);
       },
     },
   };

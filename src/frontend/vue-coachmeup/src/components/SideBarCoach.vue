@@ -8,7 +8,7 @@
   
   <script>
   export default {
-    name: 'Sidebar',
+    name: 'Sidebar-Coach',
     methods: {
       editProfile() {
         // Add your edit profile logic here
@@ -16,7 +16,7 @@
       },
       logout() {
         // Add your logout logic here
-        alert('Logout clicked');
+        this.$router.push(`/`);
       }
     }
   };

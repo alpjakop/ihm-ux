@@ -13,7 +13,7 @@
       <div class="profile-container">
         <!-- Profile picture container moved to the left -->
         <div class="profile-picture-container">
-          <img src="@/assets/pexels-cottonbro-6292457.jpg" alt="Profile Picture" class="profile-picture" />
+          <img src="@/assets/coach1.jpg" alt="Profile Picture" class="profile-picture" />
         </div>
 
         <!-- Profile information on the right, centered name -->

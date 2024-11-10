@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "@popperjs/core": "^2.11.8",
+    "@vuepic/vue-datepicker": "^10.0.0",
     "v-calendar": "^3.1.2",
     "vue-cal": "^4.10.0"
   }
