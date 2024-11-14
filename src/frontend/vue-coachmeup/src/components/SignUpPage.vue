@@ -18,7 +18,6 @@
       <div class="input-group">
         <label for="password">Password</label>
         <input type="password" id="password" v-model="password" placeholder="Enter your password" required />
-        <button type="button" @click="togglePasswordVisibility">{{ showPassword ? 'Hide' : 'Show' }}</button>
       </div>
 
       <div class="checkbox-group">
@@ -47,9 +46,6 @@ export default {
     };
   },
   methods: {
-    togglePasswordVisibility() {
-      this.showPassword = !this.showPassword;
-    },
     onSubmit() {
       // Handle sign-up logic here
       console.log('Full Name:', this.fullName);

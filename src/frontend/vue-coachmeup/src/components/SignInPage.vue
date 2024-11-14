@@ -11,7 +11,6 @@
         </div>
         <div class="input-group">
           <input type="password" placeholder="Password" v-model="password" required />
-          <button type="button" @click="togglePasswordVisibility">{{ showPassword ? 'Hide' : 'Show' }}</button>
         </div>
         <button type="submit" class="signin-button">Sign In</button>
       </form>
