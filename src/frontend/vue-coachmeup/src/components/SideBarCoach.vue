@@ -11,11 +11,9 @@
     name: 'Sidebar-Coach',
     methods: {
       editProfile() {
-        // Add your edit profile logic here
-        alert('Edit Profile clicked');
+        this.$router.push(`/coachEditProfile`);
       },
       logout() {
-        // Add your logout logic here
         this.$router.push(`/`);
       }
     }

@@ -10,6 +10,9 @@ import StudentCalendarPage from '@/views/StudentCalendarPage.vue'
 import CoachProfile1 from '@/views/CoachProfile1.vue'
 import CoachProfile2 from '@/views/CoachProfile2.vue'
 import CoachMainPage from '@/views/CoachMainPage.vue'
+import StudentProfilePage from '@/views/StudentProfilePage.vue'
+import CoachEditProfilePage from '@/views/CoachEditProfilePage.vue'
+import StudentEditProfilePage from '@/views/StudentEditProfilePage.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -68,6 +71,21 @@ const router = createRouter({
       path: '/coachProfile2',
       name: 'coachProfile2',
       component: CoachProfile2
+    },
+    {
+      path: '/studentProfile',
+      name: 'studentProfile',
+      component: StudentProfilePage
+    },
+    {
+      path: '/coachEditProfile',
+      name: 'coachEditProfile',
+      component: CoachEditProfilePage
+    },
+    {
+      path: '/studentEditProfile',
+      name: 'studentEditProfile',
+      component: StudentEditProfilePage
     }
   ]
 })

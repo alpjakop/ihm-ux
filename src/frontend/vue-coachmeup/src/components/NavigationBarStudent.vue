@@ -22,7 +22,7 @@ export default {
 
     const goToHome = () => router.push('/studentMain');
     const goToCalendar = () => router.push('/studentCalendar');
-    const goToProfile = () => router.push('/profile'); //TODO
+    const goToProfile = () => router.push('/studentProfile');
 
     return { goToHome, goToCalendar, goToProfile };
   }
