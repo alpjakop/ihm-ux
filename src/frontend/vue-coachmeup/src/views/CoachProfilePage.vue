@@ -1,27 +1,29 @@
 <!-- src/views/CoachProfileView.vue -->
 <template>
   <div class="coach-profile">
-    <!-- Navigation Bar fixed to the top -->
+    <!-- Coach-specific Navigation Bar -->
     <NavigationBarCoach />
 
-    <!-- Main content area below the navigation bar -->
-    <div class="main-content">
+    <div class="profile-content">
       <!-- Sidebar component fixed to the left -->
       <SideBarCoach />
 
-      <!-- Coach profile content occupying the remaining space on the right -->
-      <div class="profile-container">
-        <!-- Profile picture container moved to the left -->
+      <!-- Main content area for Coach Profile -->
+      <div class="photo-info">
+        <!-- Coach profile picture -->
         <div class="profile-picture-container">
-          <img src="@/assets/coach1.jpg" alt="Profile Picture" class="profile-picture" />
+          <img src="@/assets/coach1.jpg" alt="Coach photo" class="coach-photo" />
         </div>
 
-        <!-- Profile information on the right, centered name -->
-        <div class="profile-info">
-          <p class="coach-name">Coach Name</p>
-          <p><span class="label">Email:</span> email@example.com</p>
-          <p><span class="label">Phone:</span> +123 456 7890</p>
-          <p><span class="label">Bio:</span> This is a brief bio of the coach, describing their experience, background, and areas of expertise.</p>
+        <!-- Coach information -->
+        <div class="info">
+          <h2 class="coach-name">Hermann Darling</h2>
+          <h3 class="sport">TENNIS</h3>
+          <p class="coach-email"><span class="label">Email:</span> hermann@darling.com</p>
+          <p class="coach-phone"><span class="label">Phone:</span> +123 456 7890</p>
+          <p class="coach-bio">
+            <span class="label">Bio:</span> With over 29 years of experience coaching players at all levels—from beginners to competitive tournament players—I am passionate about helping athletes reach their full potential on the tennis court. I have worked with junior development programs, high school teams, adult leagues, and have also trained players competing at the USTA level.
+          </p>
         </div>
       </div>
     </div>
@@ -29,10 +31,11 @@
 </template>
 
 <script>
-import NavigationBarCoach from '../components/NavigationBarCoach.vue';
-import SideBarCoach from '../components/SideBarCoach.vue';
+import NavigationBarCoach from "@/components/NavigationBarCoach.vue";
+import SideBarCoach from "@/components/SideBarCoach.vue";
 
 export default {
+  name: "CoachProfileView",
   components: {
     NavigationBarCoach,
     SideBarCoach,
@@ -41,82 +44,85 @@ export default {
 </script>
 
 <style scoped>
-/* Wrapper for the whole page */
 .coach-profile {
+  background-color: #2b2b28;
+  color: #ffffff;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  height: 100vh;
   width: 100vw;
-  background-color: #2b2b28;
+  padding-top: 60px; /* Adjust for the fixed navbar */
 }
 
-/* Main content area with both sidebar and profile information */
-.main-content {
+/* Main content with sidebar and coach profile */
+.profile-content {
   display: flex;
   flex: 1;
-  margin-top: 60px; /* Adjust for the fixed navbar height */
 }
 
-/* Sidebar - pinned to the left */
+/* Sidebar adjustments */
 .sidebar {
   position: fixed;
-  top: 60px; /* Adjust for navbar height */
+  top: 60px;
   left: 0;
   bottom: 0;
-  width: 200px; /* Sidebar width */
+  width: 200px;
   background-color: #333;
   color: white;
   padding-top: 20px;
 }
 
-/* Coach Profile container that fills the remaining space next to sidebar */
-.profile-container {
-  margin-left: 200px; /* Offset for the sidebar */
+/* Content area next to the sidebar */
+.photo-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-left: 220px; /* Space for sidebar */
   padding: 20px;
-  display: flex;
-  flex-direction: row; /* Align profile info and picture side by side */
-  flex: 1; /* Take all remaining space */
-  gap: 20px; /* Space between profile info and picture */
-  color: white;
+  background-color: #2b2b28;
+  width: 100%;
 }
 
-/* Profile picture container moved to the left */
-.profile-picture-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-/* Increase the size of the profile picture (vertical rectangle) */
-.profile-picture {
-  width: 200px; /* Increase width */
-  height: 300px; /* Increase height */
+/* Coach photo styling */
+.coach-photo {
+  width: 250px;
+  height: 320px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
-/* Profile info displayed on the right */
-.profile-info {
+/* Information styling */
+.info {
   display: flex;
   flex-direction: column;
-  gap: 15px;
-  flex: 1; /* Make sure the profile info takes available space */
-  margin-top: 50px; /* Push the profile info further down */
+  align-items: flex-start;
+  justify-content: flex-start;
 }
 
-/* Styling for the field labels */
+.coach-name {
+  font-size: 2em;
+  color: #f5c45d;
+  margin: 0;
+  font-weight: bold;
+}
+
+.sport {
+  font-size: 1.5em;
+  color: #f5c45d;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.coach-email,
+.coach-phone,
+.coach-bio {
+  font-size: 1em;
+  margin-top: 15px;
+}
+
+/* Label for profile fields */
 .label {
   font-weight: bold;
   color: #e3b04b;
-  margin-right: 10px;
-}
-
-/* Center the coach name */
-.coach-name {
-  text-align: center;
-  font-size: 24px;
-  font-weight: bold;
-  margin-bottom: 20px;
 }
 </style>
