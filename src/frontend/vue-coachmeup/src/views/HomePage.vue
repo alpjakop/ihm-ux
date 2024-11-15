@@ -1,14 +1,35 @@
 <template>
   <div class="home">
-    <img src="@/assets/coachmeup-logo.png" alt="Coach Me Up Logo" class="logo" />
+    <NavigationBarWelcome />
+    <!-- Main Content Sections -->
+    <div class="content-sections">
+      <!-- Full-Width Welcome Image -->
+      <section class="welcome-image-section">
+        <img src="@/assets/welcome.jpg" alt="Welcome to CoachMeUp" class="welcome-image" />
+      </section>
+
+      <!-- For Coaches Section -->
+      <section class="for-coaches-students">
+        <img src="@/assets/cs-welcome.jpg" alt="Coach training an athlete" class="coach-image" />
+      </section>
+
+      <!-- Mission Section -->
+      <section class="mission-section">
+        <img src="@/assets/mission-welcome.jpg" alt="Group of coaches and students" class="mission-image" />
+      </section>
+    </div>
     <div class="button-container">
       <button class="action-button" @click="goToCoachSignIn">Coach</button>
       <button class="action-button" @click="goToStudentSignIn">Student</button>
     </div>
+
+    <!-- Logo -->
+    <img src="@/assets/coachmeup-logo.png" alt="Coach Me Up Logo" class="logo" />
   </div>
 </template>
 
 <script>
+import NavigationBarWelcome from '@/components/NavigationBarWelcome.vue';
 import { useRouter } from 'vue-router';
 
 export default {
@@ -18,6 +39,9 @@ export default {
     const goToCoachSignIn = () => router.push('/coachSignIn');
 
     return { goToStudentSignIn, goToCoachSignIn };
+  },
+  components: {
+    NavigationBarWelcome
   }
 };
 </script>
@@ -28,36 +52,80 @@ export default {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 100vh;
-  width: 100vw;
-  background-color: #2b2b28; /* Background color */
+  background-color: #2b2b28;
+  color: #ffffff;
+  widows: 100vw;
+  padding: 20px;
 }
 
 .logo {
-  width: 600px; /* Adjust as needed */
-  margin-bottom: 20px; /* Space between logo and buttons */
+  width: 500px;
+  margin-bottom: 60px;
 }
 
 .button-container {
-  display: flex; /* Use flexbox for horizontal layout */
-  gap: 20px; /* Space between buttons */
-  width: 100%; /* Full width of the container */
-  max-width: 600px; /* Adjust maximum width as needed */
+  display: flex;
+  gap: 20px;
+  max-width: 600px;
+  width: 100%;
 }
 
 .action-button {
-  background-color: #f1d6ab; /* Button color */
-  color: #000; /* Text color */
-  font-size: 25px; /* Font size */
-  padding: 30px 0; /* Button padding */
+  background-color: #e3b04b;
+  color: #2b2b28;
+  font-size: 25px;
+  font-weight: bold;
+  padding: 30px 0;
   border: none;
-  border-radius: 5px; /* Rounded corners */
+  border-radius: 5px;
   cursor: pointer;
-  flex: 1; /* Allow buttons to grow equally */
-  min-width: 150px; /* Set a minimum width for buttons */
+  flex: 1;
+  min-width: 150px;
 }
 
 .action-button:hover {
-  opacity: 0.9; /* Hover effect */
+  opacity: 0.9;
+}
+
+/* Content Section Styles */
+.content-sections {
+  margin-top: 40px;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Styles for the Welcome Image Section */
+.welcome-image-section {
+  margin-top: 50px;
+  width: 100%; /* Full width of the viewport */
+  overflow: hidden; /* Prevent any overflow issues */
+}
+
+.welcome-image {
+  width: 100%; /* Make the image span the entire width */
+  height: auto; /* Maintain aspect ratio */
+  object-fit: cover; /* Ensure the image covers the section */
+}
+
+.for-coaches {
+  width: 100%; /* Full width of the viewport */
+  overflow: hidden; /* Prevent any overflow issues */
+}
+
+.coach-image {
+  width: 100%; /* Make the image span the entire width */
+  height: auto; /* Maintain aspect ratio */
+  object-fit: cover; /* Ensure the image covers the section */
+}
+
+.mission-section {
+  width: 100%; /* Full width of the viewport */
+  overflow: hidden; /* Prevent any overflow issues */
+}
+
+.mission-image {
+  width: 100%; /* Make the image span the entire width */
+  height: auto; /* Maintain aspect ratio */
+  object-fit: cover; /* Ensure the image covers the section */
 }
 </style>

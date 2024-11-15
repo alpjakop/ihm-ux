@@ -13,7 +13,7 @@
             I have over 18 years of experience in coaching basketball at various levels, including youth leagues, high school varsity, and college-level programs. My passion lies in developing players’ fundamental skills, enhancing their basketball IQ, and empowering them to become leaders on and off the court. I’ve worked with both male and female athletes and have been particularly focused on creating a supportive environment for female athletes to excel.
           </p>
           <div class="ratings">
-            <span v-for="n in 5" :key="n" class="star">⭐</span>
+            <span v-for="n in 3" :key="n" class="star">⭐</span>
           </div>
           <!-- Appointment Section -->
           <div class="appointment-section">
