@@ -61,6 +61,7 @@ export default {
 .logo {
   width: 500px;
   margin-bottom: 60px;
+  margin-top: 40px;
 }
 
 .button-container {
@@ -68,6 +69,7 @@ export default {
   gap: 20px;
   max-width: 600px;
   width: 100%;
+  margin-top: 50px;
 }
 
 .action-button {
