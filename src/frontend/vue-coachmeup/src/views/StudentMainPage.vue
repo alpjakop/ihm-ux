@@ -49,6 +49,10 @@ export default {
         { id: 7, name: 'Alicia Reynolds', sport: 'Tennis' },
         { id: 8, name: 'Aden Bennett', sport: 'Tennis' },
         { id: 9, name: 'Graham Peck', sport: 'Badminton' },
+        { id: 10, name: 'Carl Henderson', sport: 'Badminton' },
+        { id: 11, name: 'Emily Beckett', sport: 'Box' },
+        { id: 12, name: 'Patrick Santiago', sport: 'Basketball' },
+        { id: 13, name: 'Jay Blink', sport: 'Tennis' },
         // Add more coaches here...
       ],
     };
@@ -125,7 +129,7 @@ export default {
   text-align: center;
   font-size: 18px;
   font-weight: bold;
-  color: black;
+  color: rgb(237, 226, 205);
   cursor: pointer;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
   transition: transform 0.2s;
@@ -139,19 +143,22 @@ export default {
 
 /* Different colors for each sport */
 .basketball {
-  background-color: #ef9c53;
+  background-image: url('@/assets/basketball.jpg');
   background-size: cover;
 }
 
 .tennis {
-  background-color: #fce38a; /* Light yellow for Tennis */
+  background: url('@/assets/tennis.jpg');
+  background-size: cover;
 }
 
 .badminton {
-  background-color: #eaffd0; /* Light green for Badminton */
+  background: url('@/assets/badminton.jpg');
+  background-size: cover;
 }
 .box {
-  background-color: #f38181; /* Light red for Box */
+  background: url('@/assets/box.jpg');
+  background-size: cover;
 }
 
 /* Styling for the sports filter buttons */
