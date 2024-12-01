@@ -1,6 +1,7 @@
 <template>
   <div class="home">
     <NavigationBarWelcome />
+
     <!-- Main Content Sections -->
     <div class="content-sections">
       <!-- Full-Width Welcome Image -->
@@ -54,7 +55,7 @@ export default {
   justify-content: center;
   background-color: #2b2b28;
   color: #ffffff;
-  widows: 100vw;
+  width: 100vw;
   padding: 20px;
 }
 
