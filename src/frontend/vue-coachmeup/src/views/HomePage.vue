@@ -20,8 +20,8 @@
       </section>
     </div>
     <div class="button-container">
-      <button class="action-button" @click="goToCoachSignIn">Coach</button>
-      <button class="action-button" @click="goToStudentSignIn">Student</button>
+      <button class="action-button" @click="goToCoachSignUp">Coach</button>
+      <button class="action-button" @click="goToStudentSignUp">Student</button>
     </div>
 
     <!-- Logo -->
@@ -36,10 +36,10 @@ import { useRouter } from 'vue-router';
 export default {
   setup() {
     const router = useRouter();
-    const goToStudentSignIn = () => router.push('/studentSignIn');
-    const goToCoachSignIn = () => router.push('/coachSignIn');
+    const goToStudentSignUp = () => router.push('/studentSignUp');
+    const goToCoachSignUp = () => router.push('/coachSignUp');
 
-    return { goToStudentSignIn, goToCoachSignIn };
+    return { goToStudentSignUp, goToCoachSignUp };
   },
   components: {
     NavigationBarWelcome
